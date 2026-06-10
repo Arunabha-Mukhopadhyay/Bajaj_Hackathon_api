@@ -1,0 +1,64 @@
+/* components/TreeView.module.css */
+.wrapper {
+  font-family: var(--mono);
+  font-size: 13px;
+}
+
+.node {
+  padding-left: calc(var(--depth) * 20px);
+}
+
+.label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  cursor: default;
+  user-select: none;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background: rgba(88, 166, 255, 0.08);
+}
+
+.caret {
+  color: var(--muted);
+  font-size: 11px;
+  width: 12px;
+  flex-shrink: 0;
+}
+
+.leaf {
+  color: var(--accent2);
+  font-size: 9px;
+  width: 12px;
+  flex-shrink: 0;
+}
+
+.nodeName {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.rootBadge {
+  font-size: 10px;
+  background: rgba(88, 166, 255, 0.15);
+  color: var(--accent);
+  padding: 1px 6px;
+  border-radius: 10px;
+  font-family: var(--sans);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.children {
+  border-left: 1px dashed var(--border);
+  margin-left: 17px;
+}
